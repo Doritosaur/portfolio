@@ -71,7 +71,7 @@ export const skills: SkillGroup[] = [
   },
   {
     category: "Frontend",
-    items: ["React", "Redux", "D3.js", "Tailwind CSS", "Shadcn", "HTML5/CSS3"],
+    items: ["React", "Next.js", "Redux", "D3.js", "Tailwind CSS", "Shadcn", "HTML5/CSS3"],
   },
   {
     category: "Backend",
@@ -84,6 +84,15 @@ export const skills: SkillGroup[] = [
 ];
 
 export const projects: Project[] = [
+  {
+    id: "cairn",
+    title: "Cairn",
+    description: "A local-first desktop workspace for your projects",
+    longDescription:
+      "Cairn keeps tasks, notes and decisions for each project in one SQLite file on your machine. An optional assistant, running on a local model or your own API key, only suggests changes until you accept them. Built with Tauri, Rust and React.",
+    tags: ["Tauri", "Rust", "Local-first"],
+    link: "https://cairn-landing.vercel.app/",
+  },
   {
     id: "xplot",
     title: "Xplot",
