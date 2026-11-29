@@ -103,6 +103,15 @@ export const projects: Project[] = [
     link: "https://xplot-wf8j-iota.vercel.app/",
   },
   {
+    id: "meridian",
+    title: "Meridian",
+    description: "Real-time prediction market monitor on a world map",
+    longDescription:
+      "Meridian tracks Polymarket live and flags unusual activity, like large whale trades, volume spikes and regional surges, on an interactive world map. Alerts can also go straight to Discord.",
+    tags: [],
+    link: "https://meridian-silk-nu.vercel.app/",
+  },
+  {
     id: "redline",
     title: "Redline",
     description: "Frontend performance audits that tell you what to fix",
@@ -119,14 +128,5 @@ export const projects: Project[] = [
       "A marketing site for Lumina, an AI-powered documentation platform that keeps docs in sync with your codebase. Built with React, TypeScript and Tailwind, with Lottie animations.",
     tags: [],
     link: "https://landing-001-smoky.vercel.app/",
-  },
-  {
-    id: "meridian",
-    title: "Meridian",
-    description: "Real-time prediction market monitor on a world map",
-    longDescription:
-      "Meridian tracks Polymarket live and flags unusual activity, like large whale trades, volume spikes and regional surges, on an interactive world map. Alerts can also go straight to Discord.",
-    tags: [],
-    link: "https://meridian-silk-nu.vercel.app/",
   },
 ];
