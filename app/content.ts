@@ -127,6 +127,6 @@ export const projects: Project[] = [
     longDescription:
       "Meridian tracks Polymarket live and flags unusual activity, like large whale trades, volume spikes and regional surges, on an interactive world map. Alerts can also go straight to Discord.",
     tags: [],
-    link: "https://meridian-steel-two.vercel.app/",
+    link: "https://meridian-silk-nu.vercel.app/",
   },
 ];
