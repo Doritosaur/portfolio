@@ -25,7 +25,7 @@ export const hero = {
   role: "Full Stack Engineer",
   location: "Bengaluru, India",
   resumeLink:
-    "https://drive.google.com/file/d/1U6MGHOY_zNJB7DsK5WxidJntIDfYqBsM/view?usp=sharing",
+    "https://drive.google.com/file/d/1w_O0wZNQdFeoiy1AHgOerab_VnNFTaXR/view?usp=sharing",
   socials: [
     { label: "Github", href: "https://github.com/Doritosaur" },
     { label: "LinkedIn", href: "https://www.linkedin.com/in/amanadhikari31" },
